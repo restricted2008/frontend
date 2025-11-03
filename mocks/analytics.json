@@ -1,0 +1,29 @@
+{
+  "totalProducers": 1234,
+  "totalBatches": 5678,
+  "fraudAlerts": 12,
+  "verifiedPercentage": 98,
+  "recentActivity": [
+    {
+      "date": "2024-01-15",
+      "batchesCreated": 45,
+      "batchesVerified": 42,
+      "scans": 230
+    },
+    {
+      "date": "2024-01-14",
+      "batchesCreated": 38,
+      "batchesVerified": 35,
+      "scans": 195
+    }
+  ],
+  "topProducers": [
+    {
+      "id": "550e8400-e29b-41d4-a716-446655440000",
+      "name": "Farmer John",
+      "batches": 25,
+      "rating": 4.8
+    }
+  ]
+}
+

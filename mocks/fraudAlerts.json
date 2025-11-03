@@ -1,0 +1,23 @@
+[
+  {
+    "id": "alert-001",
+    "producerId": "ABC123",
+    "producerName": "Suspicious Producer",
+    "reason": "Multiple failed verification attempts and inconsistent batch data",
+    "severity": "high",
+    "createdAt": "2024-01-15T08:00:00Z",
+    "batchIds": ["batch-999", "batch-998"],
+    "status": "pending"
+  },
+  {
+    "id": "alert-002",
+    "producerId": "XYZ789",
+    "producerName": "Questionable Supplier",
+    "reason": "Unusual quantity patterns detected",
+    "severity": "medium",
+    "createdAt": "2024-01-14T15:30:00Z",
+    "batchIds": ["batch-997"],
+    "status": "investigating"
+  }
+]
+

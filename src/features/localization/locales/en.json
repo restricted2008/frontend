@@ -1,0 +1,184 @@
+{
+  "nav": {
+    "dashboard": "Dashboard",
+    "home": "Home",
+    "analytics": "Analytics",
+    "profile": "Profile",
+    "switchRole": "Switch Role"
+  },
+  "roles": {
+    "farmer": "Farmer",
+    "distributor": "Distributor",
+    "retailer": "Retailer",
+    "consumer": "Consumer",
+    "government": "Government",
+    "admin": "Admin"
+  },
+  "actions": {
+    "register": "Register Produce",
+    "scan": "Scan QR",
+    "close": "Close",
+    "open": "Open Menu"
+  },
+  "auth": {
+    "login": "Login",
+    "signup": "Sign Up",
+    "email": "Email",
+    "password": "Password",
+    "forgotPassword": "Forgot Password?",
+    "dontHaveAccount": "Don't have an account?",
+    "alreadyHaveAccount": "Already have an account?",
+    "loginSuccess": "Login successful!",
+    "signupSuccess": "Account created successfully!"
+  },
+  "offline": {
+    "message": "You're offline. Some features may be limited."
+  },
+  "sync": {
+    "syncing": "Syncing data...",
+    "pending": "pending"
+  },
+  "common": {
+    "save": "Save",
+    "cancel": "Cancel",
+    "submit": "Submit",
+    "loading": "Loading...",
+    "error": "Error",
+    "success": "Success",
+    "retry": "Retry",
+    "back": "Back",
+    "next": "Next",
+    "continue": "Continue"
+  },
+  "onboarding": {
+    "welcome": "Welcome to KrishiRaksha",
+    "selectRole": "Select your role to get started",
+    "farmerDesc": "Register and track your produce",
+    "distributorDesc": "Manage distribution channels",
+    "retailerDesc": "Manage inventory and sales",
+    "consumerDesc": "Scan and verify produce",
+    "governmentDesc": "Monitor and analyze data"
+  },
+  "auth": {
+    "login": "Login",
+    "signup": "Sign Up",
+    "email": "Email",
+    "password": "Password",
+    "name": "Name",
+    "phone": "Phone",
+    "confirmPassword": "Confirm Password",
+    "passwordsDoNotMatch": "Passwords do not match",
+    "forgotPassword": "Forgot Password?",
+    "dontHaveAccount": "Don't have an account?",
+    "alreadyHaveAccount": "Already have an account?",
+    "loginSuccess": "Login successful!",
+    "signupSuccess": "Account created successfully!",
+    "selectAvatar": "Select Avatar",
+    "voiceInput": "Enable Voice Input",
+    "passwordResetSent": "Password Reset Link Sent",
+    "checkEmail": "Check your email for reset instructions",
+    "sendResetLink": "Send Reset Link",
+    "backToLogin": "Back to Login"
+  },
+  "farmer": {
+    "dashboard": "Farmer Dashboard",
+    "weather": "Weather",
+    "today": "Today",
+    "myBatches": "My Batches",
+    "noBatches": "No batches registered yet"
+  },
+  "distributor": {
+    "dashboard": "Distributor Dashboard",
+    "batchTimeline": "Batch Timeline"
+  },
+  "retailer": {
+    "dashboard": "Retailer Dashboard",
+    "inventory": "Inventory",
+    "quantity": "Quantity",
+    "expiry": "Expiry"
+  },
+  "consumer": {
+    "home": "Consumer Home",
+    "scanQR": "Scan QR Code",
+    "scanDesc": "Scan QR code to verify produce origin",
+    "recentScans": "Recent Scans",
+    "noScans": "No scans yet"
+  },
+  "government": {
+    "analytics": "Government Analytics",
+    "totalProducers": "Total Producers",
+    "totalBatches": "Total Batches",
+    "fraudAlerts": "Fraud Alerts",
+    "verified": "Verified",
+    "alert": "Alert",
+    "blacklist": "Blacklist"
+  },
+  "produce": {
+    "registration": "Produce Registration",
+    "name": "Produce Name",
+    "quantity": "Quantity",
+    "unit": "Unit",
+    "location": "Location",
+    "harvestDate": "Harvest Date",
+    "uploadImages": "Upload Images",
+    "qrPreview": "QR Code Preview"
+  },
+  "scan": {
+    "title": "Scan QR Code",
+    "scanning": "Scanning...",
+    "pointCamera": "Point camera at QR code",
+    "error": "Scan Error",
+    "success": "Scan Successful",
+    "batchId": "Batch ID",
+    "produce": "Produce",
+    "viewDetails": "View Details",
+    "scanAgain": "Scan Again"
+  },
+  "batch": {
+    "details": "Batch Details",
+    "quantity": "Quantity",
+    "location": "Location",
+    "harvestDate": "Harvest Date",
+    "status": "Status",
+    "verified": "Verified",
+    "blockchain": "Blockchain Verification",
+    "blockchainDesc": "This batch is verified on blockchain",
+    "addReview": "Add Review"
+  },
+  "review": {
+    "title": "Add Review",
+    "rating": "Rating",
+    "howDoYouFeel": "How do you feel?",
+    "comment": "Comment",
+    "commentPlaceholder": "Share your experience...",
+    "submit": "Submit Review"
+  },
+  "profile": {
+    "title": "Profile",
+    "language": "Language",
+    "settings": "Settings",
+    "help": "Help & Support",
+    "logout": "Logout"
+  },
+  "settings": {
+    "title": "Settings",
+    "language": "Language",
+    "languageNote": "Language preference will sync with backend when connected",
+    "notifications": "Notifications",
+    "enableNotifications": "Enable Notifications",
+    "offline": "Offline & Sync",
+    "offlineMode": "Enable Offline Mode",
+    "autoSync": "Auto Sync",
+    "account": "Account",
+    "viewProfile": "View Profile",
+    "privacyPolicy": "Privacy Policy",
+    "termsOfService": "Terms of Service",
+    "version": "Version"
+  },
+  "error": {
+    "title": "Page Not Found",
+    "message": "The page you're looking for doesn't exist",
+    "goHome": "Go Home"
+  }
+}
+

@@ -1,0 +1,136 @@
+[
+  {
+    "id": "batch-001",
+    "produceName": "Organic Tomatoes",
+    "quantity": 100,
+    "unit": "kg",
+    "location": "Farm A, Nashik, Maharashtra",
+    "harvestDate": "2024-01-15",
+    "status": "verified",
+    "verified": true,
+    "qrCode": "KR-BATCH-001-XYZ",
+    "blockchainHash": "0x1234567890abcdef1234567890abcdef1234567890abcdef1234567890abcdef",
+    "images": [
+      "https://cdn.example.com/tomatoes-1.jpg",
+      "https://cdn.example.com/tomatoes-2.jpg"
+    ],
+    "farmerId": "550e8400-e29b-41d4-a716-446655440000",
+    "farmerName": "Rajesh Kumar",
+    "certification": "Organic Certified",
+    "transportHistory": [
+      {
+        "from": "Farm A, Nashik",
+        "to": "Distribution Center, Mumbai",
+        "date": "2024-01-16T08:00:00Z",
+        "status": "in-transit"
+      }
+    ],
+    "createdAt": "2024-01-15T10:30:00Z",
+    "updatedAt": "2024-01-16T08:00:00Z"
+  },
+  {
+    "id": "batch-002",
+    "produceName": "Premium Wheat",
+    "quantity": 500,
+    "unit": "kg",
+    "location": "Farm B, Ludhiana, Punjab",
+    "harvestDate": "2024-01-14",
+    "status": "in-transit",
+    "verified": true,
+    "qrCode": "KR-BATCH-002-ABC",
+    "blockchainHash": "0xabcdef1234567890abcdef1234567890abcdef1234567890abcdef1234567890",
+    "images": [
+      "https://cdn.example.com/wheat-1.jpg"
+    ],
+    "farmerId": "550e8400-e29b-41d4-a716-446655440001",
+    "farmerName": "Harpreet Singh",
+    "certification": "FSSAI Certified",
+    "transportHistory": [
+      {
+        "from": "Farm B, Ludhiana",
+        "to": "Warehouse, Delhi",
+        "date": "2024-01-15T12:00:00Z",
+        "status": "in-transit"
+      }
+    ],
+    "createdAt": "2024-01-14T09:15:00Z",
+    "updatedAt": "2024-01-15T12:00:00Z"
+  },
+  {
+    "id": "batch-003",
+    "produceName": "Basmati Rice",
+    "quantity": 300,
+    "unit": "kg",
+    "location": "Farm C, Hooghly, West Bengal",
+    "harvestDate": "2024-01-13",
+    "status": "pending",
+    "verified": false,
+    "qrCode": "KR-BATCH-003-DEF",
+    "blockchainHash": null,
+    "images": [],
+    "farmerId": "550e8400-e29b-41d4-a716-446655440002",
+    "farmerName": "Amit Das",
+    "certification": null,
+    "transportHistory": [],
+    "createdAt": "2024-01-13T14:20:00Z",
+    "updatedAt": "2024-01-13T14:20:00Z"
+  },
+  {
+    "id": "batch-004",
+    "produceName": "Organic Spinach",
+    "quantity": 75,
+    "unit": "kg",
+    "location": "Farm D, Bangalore, Karnataka",
+    "harvestDate": "2024-01-12",
+    "status": "received",
+    "verified": true,
+    "qrCode": "KR-BATCH-004-GHI",
+    "blockchainHash": "0x9876543210fedcba9876543210fedcba9876543210fedcba9876543210fedcba",
+    "images": [
+      "https://cdn.example.com/spinach-1.jpg",
+      "https://cdn.example.com/spinach-2.jpg"
+    ],
+    "farmerId": "550e8400-e29b-41d4-a716-446655440003",
+    "farmerName": "Priya Reddy",
+    "certification": "Organic Certified",
+    "transportHistory": [
+      {
+        "from": "Farm D, Bangalore",
+        "to": "Retail Store, Bangalore",
+        "date": "2024-01-14T10:00:00Z",
+        "status": "received"
+      }
+    ],
+    "createdAt": "2024-01-12T07:00:00Z",
+    "updatedAt": "2024-01-14T10:00:00Z"
+  },
+  {
+    "id": "batch-005",
+    "produceName": "Organic Potatoes",
+    "quantity": 200,
+    "unit": "kg",
+    "location": "Farm E, Shimla, Himachal Pradesh",
+    "harvestDate": "2024-01-11",
+    "status": "expired",
+    "verified": true,
+    "qrCode": "KR-BATCH-005-JKL",
+    "blockchainHash": "0x111122223333444455556666777788889999aaaabbbbccccddddeeeeffff",
+    "images": [
+      "https://cdn.example.com/potatoes-1.jpg"
+    ],
+    "farmerId": "550e8400-e29b-41d4-a716-446655440004",
+    "farmerName": "Sunil Sharma",
+    "certification": "Organic Certified",
+    "transportHistory": [
+      {
+        "from": "Farm E, Shimla",
+        "to": "Distribution Center, Delhi",
+        "date": "2024-01-12T09:00:00Z",
+        "status": "received"
+      }
+    ],
+    "createdAt": "2024-01-11T06:00:00Z",
+    "updatedAt": "2024-01-18T15:00:00Z"
+  }
+]
+

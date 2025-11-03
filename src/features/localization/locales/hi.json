@@ -1,0 +1,51 @@
+{
+  "nav": {
+    "dashboard": "डैशबोर्ड",
+    "home": "होम",
+    "analytics": "विश्लेषण",
+    "profile": "प्रोफ़ाइल",
+    "switchRole": "भूमिका बदलें"
+  },
+  "roles": {
+    "farmer": "किसान",
+    "distributor": "वितरक",
+    "retailer": "खुदरा विक्रेता",
+    "consumer": "उपभोक्ता",
+    "government": "सरकार",
+    "admin": "व्यवस्थापक"
+  },
+  "actions": {
+    "register": "उत्पाद पंजीकृत करें",
+    "scan": "QR स्कैन करें",
+    "close": "बंद करें",
+    "open": "मेनू खोलें"
+  },
+  "auth": {
+    "login": "लॉग इन",
+    "signup": "साइन अप",
+    "email": "ईमेल",
+    "password": "पासवर्ड",
+    "forgotPassword": "पासवर्ड भूल गए?",
+    "dontHaveAccount": "खाता नहीं है?",
+    "alreadyHaveAccount": "पहले से खाता है?",
+    "loginSuccess": "लॉगिन सफल!",
+    "signupSuccess": "खाता सफलतापूर्वक बनाया गया!"
+  },
+  "offline": {
+    "message": "आप ऑफ़लाइन हैं। कुछ सुविधाएं सीमित हो सकती हैं।"
+  },
+  "sync": {
+    "syncing": "डेटा सिंक हो रहा है...",
+    "pending": "लंबित"
+  },
+  "common": {
+    "save": "सहेजें",
+    "cancel": "रद्द करें",
+    "submit": "सबमिट करें",
+    "loading": "लोड हो रहा है...",
+    "error": "त्रुटि",
+    "success": "सफलता",
+    "retry": "पुनः प्रयास करें"
+  }
+}
+

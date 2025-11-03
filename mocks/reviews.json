@@ -1,0 +1,33 @@
+[
+  {
+    "id": "review-001",
+    "batchId": "batch-001",
+    "userId": "550e8400-e29b-41d4-a716-446655440010",
+    "userName": "Consumer Carol",
+    "rating": 5,
+    "comment": "Excellent quality produce! Very fresh and organic. Highly recommend!",
+    "emoji": "😍",
+    "createdAt": "2024-01-15T09:15:00Z"
+  },
+  {
+    "id": "review-002",
+    "batchId": "batch-001",
+    "userId": "550e8400-e29b-41d4-a716-446655440011",
+    "userName": "Consumer Bob",
+    "rating": 4,
+    "comment": "Good quality, but delivery could be faster",
+    "emoji": "😊",
+    "createdAt": "2024-01-14T14:30:00Z"
+  },
+  {
+    "id": "review-003",
+    "batchId": "batch-002",
+    "userId": "550e8400-e29b-41d4-a716-446655440012",
+    "userName": "Consumer Alice",
+    "rating": 5,
+    "comment": "Perfect wheat quality, exactly as described",
+    "emoji": "😍",
+    "createdAt": "2024-01-14T11:20:00Z"
+  }
+]
+

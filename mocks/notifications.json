@@ -1,0 +1,39 @@
+[
+  {
+    "id": "notif-001",
+    "type": "success",
+    "title": "Batch Verified",
+    "message": "Your batch #batch-001 has been verified and is ready for distribution",
+    "read": false,
+    "timestamp": "2024-01-15T10:35:00Z",
+    "actionUrl": "/batch/batch-001"
+  },
+  {
+    "id": "notif-002",
+    "type": "info",
+    "title": "New Review",
+    "message": "Consumer Carol left a 5-star review for your Organic Tomatoes",
+    "read": false,
+    "timestamp": "2024-01-15T09:20:00Z",
+    "actionUrl": "/batch/batch-001"
+  },
+  {
+    "id": "notif-003",
+    "type": "warning",
+    "title": "Inventory Alert",
+    "message": "Batch #batch-002 is expiring soon (2 days remaining)",
+    "read": true,
+    "timestamp": "2024-01-14T15:10:00Z",
+    "actionUrl": "/batch/batch-002"
+  },
+  {
+    "id": "notif-004",
+    "type": "error",
+    "title": "Sync Failed",
+    "message": "Failed to sync batch #batch-003. Please check your connection.",
+    "read": false,
+    "timestamp": "2024-01-13T16:45:00Z",
+    "actionUrl": "/batch/batch-003"
+  }
+]
+

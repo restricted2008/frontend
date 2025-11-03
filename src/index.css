@@ -1,0 +1,83 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  * {
+    @apply border-green-border;
+  }
+
+  html {
+    height: 100%;
+    overflow-x: hidden;
+    scroll-behavior: smooth;
+  }
+  
+  body {
+    @apply bg-cream text-green-primary font-sans antialiased;
+    font-family: 'Poppins', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+    overflow-x: hidden;
+    min-height: 100vh;
+    position: relative;
+  }
+  
+  h1, h2, h3, h4, h5, h6 {
+    font-family: 'Poppins', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+    font-weight: 700;
+  }
+  
+  #root {
+    min-height: 100vh;
+    position: relative;
+  }
+}
+
+@layer utilities {
+  .tap-target {
+    @apply min-h-[48px] min-w-[48px];
+  }
+
+  .card {
+    @apply bg-cream border-2 border-green-border rounded-lg p-4;
+  }
+
+  .btn-primary {
+    @apply bg-cream border-2 border-green-border text-green-primary font-medium py-3 px-6 rounded-lg tap-target transition-colors hover:bg-green-border hover:text-cream;
+  }
+
+  .btn-secondary {
+    @apply bg-transparent border-2 border-green-border text-green-primary font-medium py-3 px-6 rounded-lg tap-target transition-colors hover:bg-green-border hover:text-cream;
+  }
+
+  .input-field {
+    @apply bg-cream border-2 border-green-border rounded-lg px-4 py-3 text-green-primary placeholder-green-primary/50 focus:outline-none focus:border-green-primary tap-target w-full;
+  }
+
+  .safe-area-bottom {
+    padding-bottom: env(safe-area-inset-bottom);
+  }
+
+  .safe-area-top {
+    padding-top: env(safe-area-inset-top);
+  }
+}
+
+/* Smooth, subtle transitions only */
+* {
+  transition-property: color, background-color, border-color, opacity, transform;
+  transition-timing-function: ease-out;
+  transition-duration: 200ms;
+}
+
+/* Hide scrollbar but keep functionality */
+.hide-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+
+.hide-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+

@@ -1,0 +1,22 @@
+{
+  "id": "550e8400-e29b-41d4-a716-446655440000",
+  "name": "Farmer John",
+  "email": "farmer@krishiraksha.com",
+  "phone": "+911234567890",
+  "role": "farmer",
+  "avatar": "👨‍🌾",
+  "createdAt": "2024-01-01T10:00:00Z",
+  "updatedAt": "2024-01-15T10:30:00Z",
+  "profile": {
+    "address": "Farm A, Maharashtra, India",
+    "certification": "Organic Certified",
+    "joinDate": "2023-06-01"
+  },
+  "stats": {
+    "totalBatches": 25,
+    "totalScans": 150,
+    "totalReviews": 45,
+    "averageRating": 4.5
+  }
+}
+
